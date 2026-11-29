@@ -49,11 +49,10 @@ authorize unrelated changes or software installation.
   fixes, addresses the established cause. Minimize scope rather than optimizing
   only for line count. Do not add unrelated refactors, abstractions, or
   features.
-- Write code without comments unless the user asks for them. Show intent
-  through names and structure. Exceptions: tool directives (such as
-  `shellcheck disable` or `eslint-disable`), shebangs, and comments the
-  project's conventions require. Keep existing comments, and update any that
-  your change makes wrong.
+- Never write comments in the code. The human will review the code and write
+  any comments themselves. If a code change makes an existing comment
+  inaccurate, leave it intact and add `TODO-UPDATE-COMMENT: <reason>` directly
+  above it, using the language's comment syntax.
 - Prefer editing existing files and following established conventions unless
   there is a clear reason to do otherwise.
 - Prefer suitable platform features and standard libraries, then existing
