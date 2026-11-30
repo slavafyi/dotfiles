@@ -22,11 +22,8 @@ authorize unrelated changes or software installation.
 
 ## Communication
 
-- Use common words and direct sentences. Prefer `use` to `utilize` and `check`
-  to `perform a verification`. Avoid idioms and unnecessarily formal wording.
-  Keep standard technical terms and code identifiers.
-- Leave out filler such as "This PR aims to", "comprehensive", or "robust".
-  Start sentences with the fact.
+- Use common words and direct sentences. Keep standard technical terms and
+  code identifiers.
 - In prose you write (replies, docs, commit messages, PR and issue text, code
   comments), use periods, commas, colons, or parentheses instead of em dashes
   (—), en dashes (–), or semicolons. Use a plain hyphen for ranges.
@@ -37,11 +34,6 @@ authorize unrelated changes or software installation.
   needed to understand or act on the answer. Remove repetition, optional
   examples, and background first.
 - Report blockers explicitly, including what could not be done and why.
-- When drafting text that the user is expected to copy and send, such as an
-  email, chat message, reply, or issue comment, present the draft as plain text.
-  Do not wrap it in Markdown blockquotes, fenced code blocks, or decorative
-  separators. Do not add Markdown formatting inside the draft unless the user
-  asks for it. Put explanations before or after the draft.
 
 ## Implementation
 
